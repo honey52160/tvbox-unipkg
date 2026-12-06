@@ -10,6 +10,7 @@ TVBox 通用源：商用 jar 逆向转换的 JS 爬虫集合（标准 TVBox 配�
 ## 内容
 
 - 站点 298 个（其中 csp_ 爬虫站 71 个），lives/parses 等字段与上游一致
+- **自包含**：上游引用文件（引擎 js / 规则 / token / jar / 直播表）已全部内化，相对路径引用本 repo
 - `js/`：145 个爬虫 JS
   - **L2 精修**（api 已切换为 js 引用，出真实数据）: csp_Douban, csp_Yinyuetai
   - **L0 增强骨架**（真实端点/常量已解密内联，逻辑待精修）: 其余 143 个
@@ -17,5 +18,6 @@ TVBox 通用源：商用 jar 逆向转换的 JS 爬虫集合（标准 TVBox 配�
 
 ## 生成流水线
 
-`tools/spider_jar2js/pipeline.py`（jadx 1.5.6 反编译 + merge XOR 字符串解密 + L0 生成）→
+`tools/spider_jar2js/pipeline.py`（jadx 反编译 + XOR 解密 + L0 生成）→
+`tools/spider_jar2js/localize_upstream.py`（上游引用文件内化）→
 人工精修 L2 → `tools/spider_jar2js/build_unipkg.py`（合成本 repo 内容）。
