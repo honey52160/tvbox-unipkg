@@ -1,0 +1,72 @@
+/*
+ * L0 增强骨架 — 由 tools/spider_jar2js/pipeline.py 自动生成
+ * 源类: com.github.catvod.spider.Taohuazu
+ * 模式: WEBVIEW(依赖 WebView，沙箱不可翻译，需接口分析)
+ * 反编译: jadx 1.5.6 + merge XOR 字符串解密（真实常量已内联）
+ *
+ * 解密出的真实 URL:
+ *   http://hsck484.cc
+ *
+ * 解密出的关键常量（截取）:
+ *   setHomepage\\(['\"]+(http[^'\"]+)
+ *   )) {                     str = B.c0(str.replace(
+ *   , 
+ *   ).replace(
+ *   ));                 }                 if (TextUtils.isEmpty(str) || str.length() < 4) {                     return;                 }                 str.contains(
+ *   ));                 }                 StringBuilder sb = new StringBuilder();                 sb.append(
+ *   /huadong_
+ *   stopParse
+ *   http://hsck484.cc
+ *   User-Agent
+ *   Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+ *   cookie
+ *   cateId
+ *   class
+ *   /forum-%s-%s.html
+ *   matchstr
+ *   normalthread_
+ *   GET
+ *   content
+ *   Taohuazu.homeContent change siteUrl:
+ *
+ * Java 声明的方法: categoryContent, client, detailContent, getCache, homeContent, init, onPageFinished, onReceiveValue, playerContent, searchContent, shouldInterceptRequest
+ */
+
+function csp_Taohuazu() {
+  this.cfg = '';
+  this.extend = '';
+}
+
+csp_Taohuazu.prototype.init = function (cfg) { this.cfg = cfg || ''; };
+
+csp_Taohuazu.prototype.homeContent = function (filter) {
+  // L0: 结构已还原、常量已解密，逻辑待翻译（见文件头注释）
+  return { class: [], filters: {} };
+};
+
+csp_Taohuazu.prototype.homeVideoContent = function () {
+  // Java 侧未声明该方法，按 TVBox 默认行为返回空结果
+  return { list: [] };
+};
+
+csp_Taohuazu.prototype.categoryContent = function (tid, pg, filter, extend) {
+  // L0: 结构已还原、常量已解密，逻辑待翻译（见文件头注释）
+  return { page: pg || 1, pagecount: 1, limit: 20, total: 0, list: [] };
+};
+
+csp_Taohuazu.prototype.detailContent = function (ids) {
+  // L0: 结构已还原、常量已解密，逻辑待翻译（见文件头注释）
+  return { list: [] };
+};
+
+csp_Taohuazu.prototype.searchContent = function (key, quick) {
+  // L0: 结构已还原、常量已解密，逻辑待翻译（见文件头注释）
+  return { list: [] };
+};
+
+csp_Taohuazu.prototype.playerContent = function (flag, id, vipFlags) {
+  // L0: 结构已还原、常量已解密，逻辑待翻译（见文件头注释）
+  return { parse: 1, url: id, header: {} };
+};
+
+module.exports = csp_Taohuazu;
