@@ -175,7 +175,7 @@
    "key": "Yinyuetai",
    "name": "MV | 音悦台[jar]",
    "type": 3,
-   "api": "csp_Yinyuetai",
+   "api": "https://raw.githubusercontent.com/honey52160/tvbox-unipkg/main/js/csp_Yinyuetai.js",
    "searchable": 1,
    "changeable": 0
   },

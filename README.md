@@ -11,8 +11,8 @@ TVBox 通用源：商用 jar 逆向转换的 JS 爬虫集合（标准 TVBox 配�
 
 - 站点 298 个（其中 csp_ 爬虫站 71 个），lives/parses 等字段与上游一致
 - `js/`：145 个爬虫 JS
-  - **L2 精修**（api 已切换为 js 引用，出真实数据）: csp_Douban
-  - **L0 增强骨架**（真实端点/常量已解密内联，逻辑待精修）: 其余 144 个
+  - **L2 精修**（api 已切换为 js 引用，出真实数据）: csp_Douban, csp_Yinyuetai
+  - **L0 增强骨架**（真实端点/常量已解密内联，逻辑待精修）: 其余 143 个
 - 已精修站点的 api 为 `./js/csp_Xxx.js`；未精修站点保持 `csp_Xxx` + 顶层 spider（jar 骨架兜底）
 
 ## 生成流水线
